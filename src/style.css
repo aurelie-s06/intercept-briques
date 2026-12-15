@@ -1,5 +1,40 @@
+@font-face {
+  font-family: 'Pirata One';
+  src: url('/fonts/PirataOne.ttf');
+}
+
 body {
-  background-color: #000;
+  background-color: #2b86b8;
   margin: 0;
   overflow: hidden;
+  font-family: 'Pirata One', serif;
+}
+
+.hud {
+  position: fixed;
+  top: 16px;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 2rem;
+  color: #2b1a10;
+}
+
+.play {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 12px 40px;
+  border: 0;
+  border-radius: 8px;
+  background: #a3160f;
+  color: #fff;
+  font: inherit;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.play[hidden] {
+  display: none;
 }

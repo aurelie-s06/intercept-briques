@@ -84,7 +84,7 @@ export const run = (animate)=>{
 
     animate(delta);
 
-    stats.update();
+    if(stats) stats.update();
     renderer.render( scene, camera );
   } );
 } 
